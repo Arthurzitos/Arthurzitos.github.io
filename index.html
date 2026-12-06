@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arthur Guimarães — IA em cima de vídeo de venda</title>
+  <meta name="description" content="Três sistemas de Arthur Guimarães: o Your AI Squad gera headline e gancho a partir de uma VSL, o WeCloaked filtra o clique antes da página de venda, e o GuimaDev mostra o trabalho dos agentes.">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f2f5f3">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Besley:opsz,wght@12..72,500;12..72,600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --paper: #f2f5f3;
+      --ink: #17211c;
+      --muted: #3d4f46;
+      --line: #c5d1cb;
+      --tally: #9f2b22;
+      --focus: #17211c;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { background: var(--paper); }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: "Atkinson Hyperlegible", "Segoe UI", sans-serif;
+      font-size: 1.125rem;
+      line-height: 1.55;
+    }
+
+    .skip {
+      position: absolute;
+      left: 1rem;
+      top: 0;
+      transform: translateY(-120%);
+      background: var(--ink);
+      color: var(--paper);
+      padding: 0.5rem 0.75rem;
+    }
+
+    .skip:focus { transform: none; }
+
+    main {
+      width: min(40rem, calc(100% - 2.5rem));
+      margin: 0 auto;
+      padding: 4.5rem 0 5rem;
+    }
+
+    h1, h2 {
+      font-family: Besley, Georgia, serif;
+      font-weight: 560;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+
+    h1 {
+      margin: 0 0 1.25rem;
+      font-size: clamp(2.1rem, 5vw, 3.15rem);
+      max-width: 16ch;
+    }
+
+    h2 {
+      margin: 0 0 0.85rem;
+      font-size: 1.65rem;
+    }
+
+    p { margin: 0 0 1rem; }
+
+    a {
+      color: inherit;
+      text-underline-offset: 0.16em;
+    }
+
+    a:hover { text-decoration-thickness: 2px; }
+
+    :focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 3px;
+    }
+
+    .lede {
+      font-size: 1.2rem;
+      max-width: 38rem;
+    }
+
+    .live {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      margin: 0 0 2.75rem;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .live i {
+      width: 0.55rem;
+      height: 0.55rem;
+      border-radius: 50%;
+      background: var(--tally);
+      display: inline-block;
+    }
+
+    section { margin-top: 3.25rem; }
+
+    section + section {
+      border-top: 1px solid var(--line);
+      padding-top: 2.5rem;
+    }
+
+    ol {
+      list-style: none;
+      margin: 1.5rem 0 1.5rem;
+      padding: 0;
+    }
+
+    ol li {
+      position: relative;
+      margin: 0;
+      padding: 0 0 1.15rem 1.35rem;
+      border-left: 2px solid var(--line);
+    }
+
+    ol li:last-child {
+      padding-bottom: 0;
+      border-left-color: transparent;
+    }
+
+    ol li strong { font-weight: 700; }
+
+    .see {
+      margin-top: 1.25rem;
+    }
+
+    .see a {
+      display: inline-block;
+      min-height: 2.75rem;
+      line-height: 2.75rem;
+    }
+
+    footer {
+      margin-top: 3rem;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    @media (max-width: 40rem) {
+      main { width: min(40rem, calc(100% - 2rem)); padding-top: 2.75rem; }
+      body { font-size: 1.05rem; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <main id="conteudo">
+    <h1>IA em cima de vídeo de venda</h1>
+    <p class="lede">Arthur Guimarães, Florianópolis. Três sistemas no mercado de quem vende com vídeo. Um escreve headline e gancho a partir de uma VSL. Outro filtra o clique antes da página. O terceiro é a janela em que eu vejo os agentes com que eu entrego software.</p>
+    <p class="live"><i aria-hidden="true"></i> No ar: <a href="https://yais.io/">yais.io</a> e <a href="https://wecloaked.com/">wecloaked.com</a></p>
+
+    <section aria-labelledby="squad">
+      <h2 id="squad">Your AI Squad</h2>
+      <p>Quem usa é afiliado, gestor de tráfego e produtor que vende com vídeo. O produto abre a oferta que está rodando e coloca cinco agentes em cima dela: gerente de projeto, copywriter, estrategista, mídia paga e e-mail.</p>
+      <p>O copywriter lê a transcrição da VSL e devolve headline, lead, sequência e roteiro. O de mídia pega o criativo que já vende e devolve variações para Meta e Google: gancho, corpo, pitch e teste. A extensão SPY, no Chrome, entra em todo plano, inclusive no grátis, e é por onde a oferta chega.</p>
+      <p>Eu respondo pelo backend: a API, o runtime dos agentes, a ingestão da biblioteca e a cobrança.</p>
+      <ol>
+        <li><strong>A extensão lê o anúncio público</strong> e a página da oferta.</li>
+        <li><strong>A biblioteca recebe lotes</strong>, deduplica pela origem e pelo identificador do anúncio, e re-hospeda o criativo.</li>
+        <li><strong>No chat, a pessoa cita anúncios.</strong> O backend monta o contexto na hora: o prompt daquele agente, os briefings do projeto e, de cada anúncio citado, a mídia mais um bloco com gancho, CTA, roteiro, plataforma e nicho. A montagem trunca. Não há embedding nem índice vetorial: o que o modelo vê é o que foi citado e o que o projeto já guardou.</li>
+        <li><strong>O modelo devolve a peça.</strong> A chave é a do usuário, OpenAI, Anthropic, OpenRouter ou Groq, cifrada, sem revenda de token. Há cota por dia e por mês, e a chamada tem teto de tempo.</li>
+      </ol>
+      <p>Os mesmos agentes atendem fora do site: API, linha de comando e MCP no Claude Desktop. O gerente de projeto segura briefing, agentes e entregáveis entre uma conversa e a seguinte.</p>
+      <p>O código é do grupo e fica fechado. Dá para usar o produto. Um vídeo curto, da oferta aberta até a headline, entra aqui quando eu gravar.</p>
+      <p class="see"><a href="https://yais.io/">Abrir o Your AI Squad</a></p>
+    </section>
+
+    <section aria-labelledby="cloaker">
+      <h2 id="cloaker">WeCloaked</h2>
+      <p>Produto no ar em wecloaked.com, com o nome Traffic Shield. Fica no clique, antes da página de venda, em campanha de Meta, Google e TikTok. Cada visita é decidida em milissegundos.</p>
+      <p>Quem está dentro da regra da campanha vê a oferta no domínio do cliente, com SSL e os parâmetros de rastreio preservados. Quem está fora vai para a página de reserva. A regra combina bot, scraper, país, aparelho, VPN, proxy residencial e data center. Cada decisão fica registrada com IP, ASN, lugar, aparelho e a regra que disparou.</p>
+      <p>A ligação é por DNS ou por um trecho na página. Eu construo a decisão do clique, as regras da campanha, o registro e a entrega na borda. A API é Go, o painel é TypeScript, o estado fica no PostgreSQL.</p>
+      <p>O código é do grupo e fica fechado. O site está aberto.</p>
+      <p class="see"><a href="https://wecloaked.com/">Abrir o WeCloaked</a></p>
+    </section>
+
+    <section aria-labelledby="painel">
+      <h2 id="painel">GuimaDev</h2>
+      <p>Aplicativo Windows, só meu. Tauri e Rust. Mostra a demanda, a tarefa, o modelo, o esforço e quem está coordenando. Não dispara agente, não escreve no orquestrador e não guarda prompt.</p>
+      <p>A regra com que eu entrego: um modelo executa, outro fornecedor revisa, e a integração espera essa revisão. O GuimaDev existe para eu ver o que ficou parado sem perder o que já foi feito.</p>
+    </section>
+
+    <section aria-labelledby="limite">
+      <h2 id="limite">O que esta página não mostra</h2>
+      <p>O Squad monta o contexto e chama o modelo. O WeCloaked decide o clique na borda. Nenhum dos dois é um data warehouse, um ELT em Airflow, Prefect ou Dagster, ou um modelo clássico treinado para prever conversão. A qualidade da frase, no Squad, passa pela curadoria da biblioteca e pela pessoa que aceita ou refaz a peça. Não há uma suíte de eval publicada.</p>
+    </section>
+
+    <footer>
+      <p>Arthur Guimarães. Página para leitura. O endereço do vídeo entra no lugar marcado acima.</p>
+    </footer>
+  </main>
+</body>
+</html>
